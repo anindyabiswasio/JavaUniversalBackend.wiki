@@ -1,0 +1,60 @@
+**JSON Configuration File - Still Incomplete**<br>
+
+{	"authentication": {},
+
+	"global_settings": {
+		"mongo_url": "localhost",
+		"mongo_username": "mongo",
+		"mongo_password": "password",
+		"workers": 1,
+		"admin_enable": true
+	},
+
+	"collection_defination": [{
+		"database_name": "humantouchhrms",
+		"collections": [{
+			"collection_name": "employee",
+			"policy": "Defined",
+			"readAccess": [1, 2],
+			"writeAccess": [1],
+			"table_fields": [
+				"owner", {
+					"type": "user/group",
+					"userid": 3232323,
+					"groupid": 2
+				}, {
+					"fieldname": "id",
+					"fieldtype": "Integer",
+					"regexp": "",
+					"mandatory": false,
+					"unique": true,
+					"auto_increment": false
+				}, {
+					"fieldname": "name",
+					"fieldtype": "Varchar",
+					"regexp": "",
+					"mandatory": true,
+					"unique": false,
+					"auto_increment": false
+				},
+				{
+					"fieldname": "salary",
+					"fieldtype": "Integer",
+					"regexp": "",
+					"mandatory": true,
+					"unique": false,
+					"auto_increment": false,
+				}
+			]
+		}]
+	}],
+	"usergroups": [{
+			"groupid": 1,
+			"groupname": "Admin"
+		},
+		{
+			"groupid": 2,
+			"groupname": "User"
+		}
+	]
+}
