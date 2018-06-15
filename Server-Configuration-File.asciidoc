@@ -1,6 +1,8 @@
 **JSON Configuration File - Still Incomplete**<br>
 
-{	"authentication": {},
+{	
+
+        "authentication": {},
 
 	"global_settings": {
 		"mongo_url": "localhost",
@@ -48,7 +50,8 @@
 			]
 		}]
 	}],
-	"usergroups": [{
+	
+         "usergroups": [{
 			"groupid": 1,
 			"groupname": "Admin"
 		},
@@ -57,4 +60,5 @@
 			"groupname": "User"
 		}
 	]
+
 }
