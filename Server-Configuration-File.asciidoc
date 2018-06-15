@@ -1,4 +1,4 @@
-**JSON Configuration File - Still Incomplete**<br>
+**JSON Configuration File - Still Incomplete**
 
 {	
 
